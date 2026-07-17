@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estéreo Picnic 2026 | Bogotá</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="navbar" aria-label="Navegacion principal">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+          <span class="brand-mark" aria-hidden="true">FEP</span>
+          <span class="brand-text">Estéreo Picnic</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#artistas">Artistas</a></li>
+          <li><a href="#horarios">Horarios</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="inicio" aria-label="Inicio del festival">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">20 - 22 de marzo · Parque Simón Bolívar · Bogotá</p>
+          <h1>Estéreo Picnic 2026</h1>
+          <p class="hero-copy">
+            Edición 15 del festival más importante de Latinoamérica. Tres días,
+            más de 60 artistas y una mezcla explosiva de rock, pop, electrónica
+            y música urbana en el corazón de Bogotá.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#horarios">Ver horarios</a>
+            <a class="btn btn-secondary" href="#contacto">Comprar boletas</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Informacion destacada">
+          <span>+60 artistas</span>
+          <span>4 escenarios</span>
+          <span>Edición 15</span>
+        </aside>
+      </section>
+
+      <section class="section section-light" id="artistas">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Line-up 2026</p>
+          <h2>Headliners confirmados</h2>
+          <p>
+            Tyler, The Creator, The Killers, Sabrina Carpenter y Deftones
+            lideran un cartel con Lorde, Skrillex, Young Miko y decenas
+            de propuestas internacionales y locales.
+          </p>
+        </div>
+
+        <div class="artist-grid">
+          <article class="artist-card reveal" data-artista="tyler-the-creator">
+            <img
+              src="tyler.jpg"
+              alt="Artista en escenario con luces de concierto"
+            />
+            <div class="artist-info">
+              <p>Escenario Principal · Viernes 20 mar</p>
+              <h3>
+                <a class="artist-link" data-artista="tyler-the-creator" href="#">Tyler, The Creator</a>
+              </h3>
+              <div class="artist-actions">
+                <button class="chip-button" type="button">Agregar a mi ruta</button>
+                <a class="btn btn-secondary btn-details" data-artista="tyler-the-creator" href="#">Ver detalles</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="artist-card reveal" data-artista="the-killers">
+            <img
+              src="killers.jpg"
+              alt="Multitud frente a escenario de festival"
+            />
+            <div class="artist-info">
+              <p>Escenario Principal · Sábado 21 mar</p>
+              <h3>
+                <a class="artist-link" data-artista="the-killers" href="#">The Killers</a>
+              </h3>
+              <div class="artist-actions">
+                <button class="chip-button" type="button">Agregar a mi ruta</button>
+                <a class="btn btn-secondary btn-details" data-artista="the-killers" href="#">Ver detalles</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="artist-card reveal" data-artista="sabrina-carpenter">
+            <img
+              src="sabrina.jpg"
+              alt="Cantante en concierto con luces"
+            />
+            <div class="artist-info">
+              <p>Escenario Principal · Domingo 22 mar</p>
+              <h3>
+                <a class="artist-link" data-artista="sabrina-carpenter" href="#">Sabrina Carpenter</a>
+              </h3>
+              <div class="artist-actions">
+                <button class="chip-button" type="button">Agregar a mi ruta</button>
+                <a class="btn btn-secondary btn-details" data-artista="sabrina-carpenter" href="#">Ver detalles</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="artist-card reveal" data-artista="deftones">
+            <img
+              src="deftones.jpg"
+              alt="Banda de rock en concierto"
+            />
+            <div class="artist-info">
+              <p>Escenario Principal · Viernes 20 mar</p>
+              <h3>
+                <a class="artist-link" data-artista="deftones" href="#">Deftones</a>
+              </h3>
+              <div class="artist-actions">
+                <button class="chip-button" type="button">Agregar a mi ruta</button>
+                <a class="btn btn-secondary btn-details" data-artista="deftones" href="#">Ver detalles</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="artist-card reveal" data-artista="lorde">
+            <img
+              src="lorde.jpg"
+              alt="Cantante en escenario con luces"
+            />
+            <div class="artist-info">
+              <p>Escenario Principal · Sábado 21 mar</p>
+              <h3>
+                <a class="artist-link" data-artista="lorde" href="#">Lorde</a>
+              </h3>
+              <div class="artist-actions">
+                <button class="chip-button" type="button">Agregar a mi ruta</button>
+                <a class="btn btn-secondary btn-details" data-artista="lorde" href="#">Ver detalles</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="artist-card reveal" data-artista="young-miko">
+            <img
+              src="youngmiko.jpg"
+              alt="Artista urbana en concierto"
+            />
+            <div class="artist-info">
+              <p>Escenario Adidas · Viernes 20 mar</p>
+              <h3>
+                <a class="artist-link" data-artista="young-miko" href="#">Young Miko</a>
+              </h3>
+              <div class="artist-actions">
+                <button class="chip-button" type="button">Agregar a mi ruta</button>
+                <a class="btn btn-secondary btn-details" data-artista="young-miko" href="#">Ver detalles</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="artist-card reveal" data-artista="skrillex">
+            <img
+              src="skrillex.jpg"
+              alt="DJ en concierto electronico"
+            />
+            <div class="artist-info">
+              <p>Escenario Adidas · Sábado 21 mar</p>
+              <h3>
+                <a class="artist-link" data-artista="skrillex" href="#">Skrillex</a>
+              </h3>
+              <div class="artist-actions">
+                <button class="chip-button" type="button">Agregar a mi ruta</button>
+                <a class="btn btn-secondary btn-details" data-artista="skrillex" href="#">Ver detalles</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="horarios">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Agenda FEP 2026</p>
+          <h2>Horarios del festival</h2>
+          <p>Filtra por día y arma tu recorrido entre los escenarios del Parque Simón Bolívar.</p>
+        </div>
+
+        <div class="schedule-controls reveal" role="tablist" aria-label="Filtrar horarios por dia">
+          <button class="day-filter active" type="button" data-day="todos">Todos</button>
+          <button class="day-filter" type="button" data-day="viernes">Vie 20 mar</button>
+          <button class="day-filter" type="button" data-day="sabado">Sáb 21 mar</button>
+          <button class="day-filter" type="button" data-day="domingo">Dom 22 mar</button>
+        </div>
+
+        <div class="schedule-list reveal">
+          <article class="schedule-item" data-day="viernes">
+            <time>14:00</time>
+            <div>
+              <h3>Puertas abiertas</h3>
+              <p>Ingreso general, activaciones de marca y zona gastronómica.</p>
+            </div>
+            <span>Vie 20</span>
+          </article>
+          <article class="schedule-item" data-day="viernes">
+            <time>18:00</time>
+            <div>
+              <h3>
+                <a class="schedule-artist-link" data-artista="young-miko" href="#">Young Miko</a>
+              </h3>
+              <p>Escenario Adidas · Reggaeton y música urbana latina.</p>
+            </div>
+            <span>Vie 20</span>
+          </article>
+          <article class="schedule-item" data-day="viernes">
+            <time>19:30</time>
+            <div>
+              <h3>
+                <a class="schedule-artist-link" data-artista="deftones" href="#">Deftones</a>
+              </h3>
+              <p>Escenario Principal · Metal alternativo y rock experimental.</p>
+            </div>
+            <span>Vie 20</span>
+          </article>
+          <article class="schedule-item" data-day="viernes">
+            <time>22:00</time>
+            <div>
+              <h3>
+                <a class="schedule-artist-link" data-artista="tyler-the-creator" href="#">Tyler, The Creator</a>
+              </h3>
+              <p>Headliner · Escenario Principal · Hip-hop y producción experimental.</p>
+            </div>
+            <span>Vie 20</span>
+          </article>
+          <article class="schedule-item" data-day="sabado">
+            <time>14:00</time>
+            <div>
+              <h3>Puertas abiertas</h3>
+              <p>Ingreso general, activaciones de marca y zona gastronómica.</p>
+            </div>
+            <span>Sáb 21</span>
+          </article>
+          <article class="schedule-item" data-day="sabado">
+            <time>20:00</time>
+            <div>
+              <h3>
+                <a class="schedule-artist-link" data-artista="lorde" href="#">Lorde</a>
+              </h3>
+              <p>Escenario Principal · Pop alternativo e intimista.</p>
+            </div>
+            <span>Sáb 21</span>
+          </article>
+          <article class="schedule-item" data-day="sabado">
+            <time>21:30</time>
+            <div>
+              <h3>
+                <a class="schedule-artist-link" data-artista="skrillex" href="#">Skrillex</a>
+              </h3>
+              <p>Escenario Adidas · EDM y dubstep de alta energía.</p>
+            </div>
+            <span>Sáb 21</span>
+          </article>
+          <article class="schedule-item" data-day="sabado">
+            <time>23:45</time>
+            <div>
+              <h3>
+                <a class="schedule-artist-link" data-artista="the-killers" href="#">The Killers</a>
+              </h3>
+              <p>Headliner · Escenario Principal · Rock alternativo en vivo.</p>
+            </div>
+            <span>Sáb 21</span>
+          </article>
+          <article class="schedule-item" data-day="domingo">
+            <time>14:00</time>
+            <div>
+              <h3>Puertas abiertas</h3>
+              <p>Ingreso general, activaciones de marca y zona gastronómica.</p>
+            </div>
+            <span>Dom 22</span>
+          </article>
+          <article class="schedule-item" data-day="domingo">
+            <time>21:00</time>
+            <div>
+              <h3>
+                <a class="schedule-artist-link" data-artista="sabrina-carpenter" href="#">Sabrina Carpenter</a>
+              </h3>
+              <p>Headliner · Escenario Principal · Pop global en su mejor momento.</p>
+            </div>
+            <span>Dom 22</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-light" id="galeria">
+        <div class="section-heading reveal">
+          <p class="eyebrow">FEP vibes</p>
+          <h2>Galería</h2>
+          <p>La energía del Estéreo Picnic: escenarios, público y luces que definen cada edición.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <button class="gallery-item" type="button" aria-label="Abrir foto del escenario principal">
+            <img
+              src="gal1.jpg"
+              alt="Escenario principal del festival con luces"
+            />
+          </button>
+          <button class="gallery-item" type="button" aria-label="Abrir foto de luces de concierto">
+            <img
+              src="gal2.jpg"
+              alt="Luces de concierto sobre el escenario"
+            />
+          </button>
+          <button class="gallery-item tall" type="button" aria-label="Abrir foto de festival al aire libre">
+            <img
+              src="gal3.jpg"
+              alt="Festival al aire libre con publico reunido"
+            />
+          </button>
+          <button class="gallery-item" type="button" aria-label="Abrir foto de publico celebrando">
+            <img
+              src="gal4.jpg"
+              alt="Publico celebrando durante un concierto"
+            />
+          </button>
+          <button class="gallery-item wide" type="button" aria-label="Abrir foto de escenario con humo">
+            <img
+              src="gal5.jpg"
+              alt="Escenario con humo, luces y multitud"
+            />
+          </button>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contacto">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Boletas e información</p>
+          <h2>Vive el Estéreo Picnic 2026</h2>
+          <p>
+            Escríbenos para planes de grupo, prensa, patrocinios o dudas sobre
+            accesibilidad. Te responderemos con la información que necesitas.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> info@festivalestereopicnic.com</li>
+            <li><strong>Web:</strong> festivalestereopicnic.com</li>
+            <li><strong>Ubicación:</strong> Parque Metropolitano Simón Bolívar, Bogotá</li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <label>
+            Nombre
+            <input type="text" name="name" placeholder="Tu nombre" required />
+          </label>
+          <label>
+            Correo
+            <input type="email" name="email" placeholder="tu@email.com" required />
+          </label>
+          <label>
+            Mensaje
+            <textarea name="message" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand footer-brand" href="#inicio">
+          <span class="brand-mark" aria-hidden="true">EP</span>
+          <span class="brand-text">Estéreo Picnic</span>
+        </a>
+        <p>Festival Estéreo Picnic 2026 · Edición 15 · Bogotá, Colombia.</p>
+      </div>
+      <div class="footer-links" aria-label="Redes sociales">
+        <a href="mailto:sr.samueltx@gmail.com">Email</a>
+        <a href="https://festivalestereopicnic.com" target="_blank" rel="noopener">Web oficial</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" type="button" aria-label="Cerrar galeria">&times;</button>
+      <img src="" alt="" />
+    </div>
+
+    <script src="../js/artistas.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
